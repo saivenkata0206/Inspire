@@ -179,7 +179,7 @@ footer{background:#071625;color:#d2dce5;padding:32px 0}.footer-main{display:flex
     <circle class="loader-track" cx="24" cy="24" r="20"></circle>
     <circle class="loader-progress" cx="24" cy="24" r="20" transform="rotate(-90 24 24)"></circle>
   </svg>
-  <div><strong id="submissionLoadingTitle">Submitting your enquiry…</strong><span id="submissionLoadingText">Please keep this page open. This usually takes around 40 seconds.</span></div>
+  <div><strong id="submissionLoadingTitle">Submitting your enquiry…</strong><span id="submissionLoadingText">Please keep this page open. We are currently experiencing high Volume of enquiries.</span></div>
 </div>
 </form>
 <p class="form-note" id="enquiryStatus" role="status" aria-live="polite" style="display:none"></p>
@@ -211,7 +211,7 @@ if(enquiryForm && enquiryButton && enquiryStatus && submissionLoading){
     enquiryStatus.style.display='none';
     submissionLoading.style.display='flex';
     submissionLoadingTitle.textContent='Submitting your enquiry…';
-    submissionLoadingText.textContent='Please keep this page open. This usually takes around 40 seconds.';
+    submissionLoadingText.textContent='Please keep this page open. We are currently experiencing high Volume of enquiries.';
     const loadingMessageTimer=setTimeout(()=>{
       submissionLoadingTitle.textContent='Still sending your enquiry…';
       submissionLoadingText.textContent='Thank you for waiting. Please keep this page open while we finish submitting it.';
